@@ -1,0 +1,1 @@
+ClassDiagram ![Classdigram](231440-STIW3054-A172-A2/ClassDiagram.png)
